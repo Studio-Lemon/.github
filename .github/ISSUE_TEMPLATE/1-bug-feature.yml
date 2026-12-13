@@ -1,24 +1,20 @@
 name: 🐞 Bug/fout melden
-description: Meld een bug/probleem zodat we uw website kunnen verbeteren
+description: Meld een bug of probleem, dan verbeteren we je website
 title: "[BUG] Korte beschrijving probleem"
 body:
 - type: markdown
   attributes:
     value: |
-      Je kan via deze route een bug/probleem melden.
+      Hier meld je een bug of probleem.
 - type: textarea
   attributes:
     label: Beschrijving van het probleem
-    description: Beschrijf zo gedetailleerd mogelijk wat het probleem is. Je kan hier ook screenshots plaatsen.
+    description: Beschrijf zo precies mogelijk wat er misgaat. Je kunt hier ook screenshots plaatsen.
   validations:
     required: true
 - type: input
   attributes:
     label: URL waar het probleem zich voordoet
-    description: Plak de URL op de plek waar het probleem zich voordoet.
-  validations:
-    required: false
-  validations:
-    required: false
+    description: Plak de URL van de pagina waar het probleem zich voordoet.
   validations:
     required: false
